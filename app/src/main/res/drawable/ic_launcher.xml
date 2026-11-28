@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Rising signal bars on a dark rounded square. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#10232A"
+        android:pathData="M12,0 H36 A12,12 0 0 1 48,12 V36 A12,12 0 0 1 36,48 H12 A12,12 0 0 1 0,36 V12 A12,12 0 0 1 12,0 Z" />
+    <path android:fillColor="#3DD6B5" android:pathData="M10,29 h5 v9 h-5 z" />
+    <path android:fillColor="#3DD6B5" android:pathData="M18,23 h5 v15 h-5 z" />
+    <path android:fillColor="#3DD6B5" android:pathData="M26,17 h5 v21 h-5 z" />
+    <path android:fillColor="#86EDD6" android:pathData="M34,10 h5 v28 h-5 z" />
+</vector>

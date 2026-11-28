@@ -1,0 +1,23 @@
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+__pycache__/
+k/
+plug_test_results.txt
+*.apk
+tests/device/out/
+tests/device/spare_plugs.local.json
+# This home network's gateway address.
+app/src/main/python/bandwatch/network_local.py
+# One-off experiments used to work out the plug commands. Kept locally only.
+/plug_test.py
+/lamp_test.py
+/offline_test.py
+/ep10_test.py
+/combo_test.py
+# Secrets and signing keys must never be committed.
+*.keystore
+*.jks
+.env
