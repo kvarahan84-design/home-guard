@@ -7,6 +7,35 @@ it is restarted. Rather than power-cycling everything every morning, Home Guard 
 the band and reboots your chosen devices through **TP-Link Kasa smart plugs only when
 n41 is missing**. It can also tell you whether your **cameras** came back.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/dashboard.png" width="260" alt="Dashboard showing the n41 band, signal bars and readings, the next check and the plug list"></td>
+    <td align="center"><img src="docs/screenshots/slow-band.png" width="260" alt="Dashboard in amber after the gateway dropped to n25"></td>
+    <td align="center"><img src="docs/screenshots/rebooting.png" width="260" alt="Four plugs counting down during a reboot"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>All good on n41</b></td>
+    <td align="center"><b>n41 is missing</b></td>
+    <td align="center"><b>Rebooting, each on its own timer</b></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/plugs-and-cameras.png" width="260" alt="Plugs, cameras that are online or asleep, and recent runs"></td>
+    <td align="center"><img src="docs/screenshots/settings.png" width="260" alt="Settings with the daily schedule, retries and device list"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Cameras and history</b></td>
+    <td align="center"><b>Settings</b></td>
+  </tr>
+</table>
+
+<sub>Taken on an emulator with made-up devices, account and gateway readings. In place of
+"Mains powered" and "Solar powered", the app shows each camera's network address.</sub>
+
 ## What it does
 
 - **Dashboard:** the current 5G band, signal bars, RSRP, SINR, RSRQ and RSSI, how long
